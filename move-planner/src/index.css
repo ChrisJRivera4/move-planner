@@ -1,0 +1,17 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Outfit', 'Segoe UI', sans-serif; background: linear-gradient(135deg, #FAF5F0 0%, #F0EBE3 100%); color: #1a1a1a; min-height: 100vh; }
+input, select, button { font-family: inherit; }
+input:focus, select:focus { outline: 2px solid #F59E0B; outline-offset: -1px; }
+button { transition: opacity 0.15s; }
+button:hover { opacity: 0.85; }
+button:active { transform: scale(0.98); }
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #D1D5DB; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #9CA3AF; }
+
+/* Connection status pulse */
+@keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.5; } }
+.pulse { animation: pulse 2s ease-in-out infinite; }
